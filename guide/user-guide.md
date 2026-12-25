@@ -5,8 +5,8 @@ status: maintained
 canonical: false
 source_repository: openglance/openglance
 source_path: docs/user-guide.md
-source_revision: 36b3d84fa3232e0944b3762527c3af802e950fb4
-last_updated: 2026-10-28
+source_revision: 7d933b8b138897bab4dc6dc5dfd6b9ff49fe3217
+last_updated: 2026-12-25
 ai_snippet: "[Guide] Try OpenGlance reading, editing cues, Mermaid, MDX-lite, Agent Context, Sync, and links in one public repository"
 ---
 
@@ -66,6 +66,14 @@ Open [Markdown and Live](../demos/markdown-live.md), then try:
 Open [Link previews](../demos/link-previews.md) to try local document summaries, section and source-line
 excerpts, and GitHub context through your current local `gh` login. Cards work in Preview and Live;
 move into the card to read more, choose **Open**, or press `Escape` to dismiss.
+
+If the file list or Git status looks out of date, click **Refresh now** (↻) in the top bar or switch
+back to the OpenGlance window. Either action starts a local check. In Preview, changes to the open
+file usually appear as soon as OpenGlance receives a file event. A new commit, a change to MDX data,
+or a missed file event may take about a minute to appear.
+
+Before you edit in Source or Live, OpenGlance checks the current file. Both editors then check for
+external changes every two seconds and save your edits after a short pause in typing.
 
 ## 3. Make a focused change in Live
 
