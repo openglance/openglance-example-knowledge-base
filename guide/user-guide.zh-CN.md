@@ -5,8 +5,8 @@ status: maintained
 canonical: false
 source_repository: openglance/openglance
 source_path: docs/user-guide.zh-CN.md
-source_revision: 36b3d84fa3232e0944b3762527c3af802e950fb4
-last_updated: 2026-10-28
+source_revision: 7d933b8b138897bab4dc6dc5dfd6b9ff49fe3217
+last_updated: 2026-12-25
 ai_snippet: "[使用指南] 在一个公开仓库中体验 OpenGlance 阅读、文档改动提示、编辑、Mermaid、MDX-lite、Agent Context、Sync 与链接"
 ---
 
@@ -56,6 +56,13 @@ Preview 用于只读浏览渲染后的 Markdown 或 MDX。文档仍保留来源�
 打开[链接预览 Demo](../demos/link-previews.md)，体验本地文档摘要、章节和源文件行，以及通过本机当前
 `gh` 登录读取的 GitHub 内容。Preview 和 Live 都支持悬停卡片；移入卡片可以展开阅读或打开链接，
 按 `Escape` 关闭。
+
+如果文件列表或 Git 状态还没更新，点击顶部的 **立即刷新**（↻），或切回 OpenGlance 窗口，都能立即发起
+本地检查。在 Preview 中，当前文件的修改通常会在收到文件变更通知后立即显示。新的提交、MDX 数据的
+变化或漏掉的文件变更通知，可能要等约一分钟才会反映在页面上。
+
+进入 Source 或 Live 时，OpenGlance 会先检查当前文件，确认后才能编辑。这两种模式每两秒检查一次
+外部变更，暂停输入片刻后会自动保存。
 
 ## 3. 在 Live 中做小范围修改
 
